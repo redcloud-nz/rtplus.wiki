@@ -14,3 +14,6 @@ To implement a solution for tracking the competencies required of New Zealand Re
 - *skill-group* - A grouping of skills within a *skill-package*.
 - *skill-package* - A set of skills that relate to a capability.
 
+
+## Recorder
+The [Competency Recorder](https://www.rtplus.nz/tools/competency-recorder) is the interface for recording skill checks. It allows recording both individual skill-checks and skill-check-sessions.
