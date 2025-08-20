@@ -8,8 +8,10 @@ TODO: replace links with images of the icons:
 
 - [`ArrowDownAZIcon`](https://lucide.dev/icons/arrow-down-a-z) - In a `data-table`, indicates that a column is sorted in ascending order. 
 - [`ArrowDownZAIcon`](https://lucide.dev/icons/arrow-down-z-a) - In a `data-table`, indicates that a column is sorted in descending order.
+- [`ChevronDownIcon`](https://lucide.dev/icons/chevron-down) - Indicates content that is currently collapsed and upon clicking, expands the content.
 - [`ChevronLeftIcon`](https://lucide.dev/icons/chevron-left) - In a paginated `data-table`, moves to the previous page (if available).
 - [`ChevronRightIcon`](https://lucide.dev/icons/chevron-right) - In a paginated `data-table`, moves to the next page (if available).
+- [`ChevronUpIcon`](//lucide.dev/icons/chevron-up) - Indicates content that is collapsible and upon clicking, collapses the content.
 - [`EllipsisVerticalIcon`](https://lucide.dev/icons/ellipsis-vertical) - In a `data-table` column, it opens the column specific options.
 - [`InfoIcon`](https://lucide.dev/icons/info) - On a `card-header` it opens the card description.
 - [`PanelLeftIcon`](https://lucide.dev/icons/panel-left) - Toggles the left sidebar.
