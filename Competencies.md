@@ -16,4 +16,22 @@ To implement a solution for tracking the competencies required of New Zealand Re
 
 
 ## Recorder
-The [Competency Recorder](https://www.rtplus.nz/tools/competency-recorder) is the interface for recording skill checks. It allows recording both individual skill-checks and skill-check-sessions.
+The [Competency Recorder](https://www.rtplus.nz/tools/competency-recorder) is the interface for recording skill checks. It allows recording both individual skill-checks and skill-check-sessions. It can be found under the tools menu.
+
+### Single Mode
+The simplest way to record a skill-check is with the 'Single' mode. You just have to select a team member, a skill, and a competency level.
+
+Disadvantages of single mode:
+- Restricted to team admins
+- Need to pick from all active team members
+- Need to pick from all active skills
+
+### Sessions Mode
+'Session' mode is more complicated than 'Single' mode but it streamlines the recording of multiple skill checks.
+
+Sessions are created by a team admin on the 'Team Sessions' page (_Team > Competencies > Team Sessions_). One a session is created the admin can assign skills, assessees and assessors. If the admin has assigned themself as an aassesor, they can then use the 'Recorder' button to go to the Competency Recorder.
+
+In the competency recorder, anyone that has been assigned as an assessor can add/remove assessees, assessors, and skills.
+
+By assigning assessees and skills to the session, the assessor is provided with a smaller set of options when recording checks. Additionally various different entry options become feasible.
+
